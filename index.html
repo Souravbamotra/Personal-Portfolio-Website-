@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sourav Bamotra | B.Tech Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <style>
+      .hero-bg {
+          background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.95)),
+          url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=2070');
+          background-size: cover;
+          background-position: center;
+      }
+      /* Custom Stylish Underline */
+      .name-underline {
+          height: 4px;
+          width: 100px;
+          background: #22d3ee; /* Cyan 400 */
+          margin: 20px auto;
+          border-radius: 2px;
+          position: relative;
+      }
+      .name-underline::after {
+          content: '';
+          position: absolute;
+          left: 120px;
+          height: 4px;
+          width: 40px;
+          background: rgba(34, 211, 238, 0.3);
+          border-radius: 2px;
+      }
+    </style>
+  </head>
+  <body class="bg-[#020617] font-sans text-slate-300">
+    <nav class="fixed top-0 z-50 w-full border-b border-slate-800 bg-[#020617]/90 backdrop-blur-md">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+        <span class="text-xl font-black tracking-tighter text-white">SOURAV BAMOTRA<span class="text-cyan-500">.</span></span>
+        <a href="#contact" class="rounded-full bg-white px-6 py-2 text-xs font-bold text-slate-900 transition-all hover:bg-cyan-500">LET'S TALK</a>
+      </div>
+    </nav>
+
+    <header class="hero-bg flex h-screen items-center justify-center px-6">
+      <div class="text-center">
+        <h2 class="mb-4 font-mono text-sm tracking-[0.4em] text-cyan-500 uppercase">B.Tech Computer Engineering</h2>
+
+        <h1 class="mb-2 text-5xl font-black tracking-tight text-white uppercase md:text-8xl">SOURAV BAMOTRA</h1>
+        <div class="name-underline"></div>
+
+        <p class="mx-auto mt-6 mb-10 max-w-2xl text-lg leading-relaxed text-slate-400">Student at <span class="font-semibold text-white">Silver Oak University</span>. Passionate about developing modern web architectures and solving complex engineering problems.</p>
+
+        <div class="flex flex-col items-center justify-center gap-6 md:flex-row">
+          <button id="hireMeBtn" class="rounded bg-cyan-500 px-12 py-4 font-black tracking-widest text-slate-900 uppercase shadow-xl transition-all hover:bg-white">Hire Me</button>
+        </div>
+      </div>
+    </header>
+
+    <section id="contact" class="bg-slate-900 px-6 py-32">
+      <div class="mx-auto max-w-6xl">
+        <div class="grid gap-20 md:grid-cols-2">
+          <div class="text-white">
+            <h2 class="mb-4 text-4xl font-black tracking-tighter uppercase">Contact Information</h2>
+            <div class="mb-12 h-1 w-16 bg-cyan-500"></div>
+
+            <div class="space-y-12">
+              <div class="flex items-start gap-6">
+                <i class="fa-solid fa-paper-plane mt-1 text-2xl text-cyan-400"></i>
+                <div>
+                  <h4 class="mb-1 text-xs font-bold tracking-widest text-slate-400 uppercase">Email Me</h4>
+                  <p class="text-2xl font-bold">sourav.bamotra@email.com</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-6">
+                <i class="fa-solid fa-building-columns mt-1 text-2xl text-cyan-400"></i>
+                <div>
+                  <h4 class="mb-1 text-xs font-bold tracking-widest text-slate-400 uppercase">Campus</h4>
+                  <p class="text-2xl font-bold">Silver Oak University, Ahmedabad</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-6">
+                <i class="fa-brands fa-linkedin mt-1 text-2xl text-cyan-400"></i>
+                <div>
+                  <h4 class="mb-1 text-xs font-bold tracking-widest text-slate-400 uppercase">Connect</h4>
+                  <p class="text-2xl font-bold">linkedin.com/in/souravbamotra</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-700 bg-slate-800/50 p-10 shadow-2xl backdrop-blur-sm">
+            <form class="space-y-6">
+              <input type="text" placeholder="Full Name" class="w-full rounded-lg border border-slate-700 bg-[#020617] p-4 text-white transition outline-none focus:border-cyan-500" />
+              <input type="email" placeholder="Email Address" class="w-full rounded-lg border border-slate-700 bg-[#020617] p-4 text-white transition outline-none focus:border-cyan-500" />
+              <textarea placeholder="Tell me about your project" rows="4" class="w-full rounded-lg border border-slate-700 bg-[#020617] p-4 text-white transition outline-none focus:border-cyan-500"></textarea>
+              <button type="button" class="w-full rounded-lg bg-white py-4 font-black tracking-widest text-slate-900 uppercase transition-colors hover:bg-cyan-500">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-t border-slate-800 py-12 text-center">
+      <p class="font-mono text-sm tracking-widest text-slate-500 uppercase">&copy; 2026 SOURAV BAMOTRA</p>
+    </footer>
+
+    <script>
+      document.getElementById('hireMeBtn').addEventListener('click', function() {
+          document.getElementById('contact').scrollIntoView({
+              behavior: 'smooth'
+          });
+      });
+    </script>
+  </body>
+</html>
